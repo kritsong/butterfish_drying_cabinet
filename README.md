@@ -28,7 +28,7 @@ The dataset includes the geometric stress test split and stratified folds using 
 Ensure you have Python 3.9+ installed and install the required dependencies. You will need standard scientific libraries:
 
 ```bash
-pip install torch torchvision pandas matplotlib seaborn pillow scikit-learn
+pip install -r requirements.txt
 ```
 
 ### 2. Running the Evaluation
