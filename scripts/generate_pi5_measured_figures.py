@@ -11,17 +11,17 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--input-csv",
         type=Path,
-        default=Path(r"D:\new_fish\results\final_paper_simtest_v2\tables\pi5_measured_int8_results.csv"),
+        default=Path(r"D:\new_fish\results\main_evaluation\tables\pi5_measured_int8_results.csv"),
     )
     parser.add_argument(
         "--figures-dir",
         type=Path,
-        default=Path(r"D:\new_fish\results\final_paper_simtest_v2\figures"),
+        default=Path(r"D:\new_fish\results\main_evaluation\figures"),
     )
     parser.add_argument(
         "--tables-dir",
         type=Path,
-        default=Path(r"D:\new_fish\results\final_paper_simtest_v2\tables"),
+        default=Path(r"D:\new_fish\results\main_evaluation\tables"),
     )
     return parser.parse_args()
 

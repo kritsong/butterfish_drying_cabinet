@@ -6,7 +6,7 @@ import numpy as np
 import pandas as pd
 
 
-DEFAULT_OUTPUT_DIR = Path(r"D:\new_fish\results\final_paper_simtest_v2\figures")
+DEFAULT_OUTPUT_DIR = Path(r"D:\new_fish\results\main_evaluation\figures")
 DEFAULT_PREDICTIONS = (
     Path(r"D:\new_fish")
     / "results"

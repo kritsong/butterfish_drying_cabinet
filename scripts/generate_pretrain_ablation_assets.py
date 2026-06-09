@@ -21,7 +21,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--output-dir",
         type=Path,
-        default=Path("results/final_paper_simtest_v2"),
+        default=Path("results/main_evaluation"),
     )
     parser.add_argument(
         "--max-epochs",

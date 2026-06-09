@@ -12,7 +12,7 @@ DEFAULT_MANIFEST = ROOT / "classification_dataset_extended_strict" / "realworld_
 DEFAULT_OUTPUT = (
     ROOT
     / "results"
-    / "final_paper_simtest_v2"
+    / "main_evaluation"
     / "figures"
     / "fig_realworld_simulation_examples.jpg"
 )
