@@ -1,0 +1,4 @@
+split,dried_images,dried_videos,dried_video_ids,in_process_images,in_process_videos,in_process_video_ids,total_images,total_videos,dried_share_pct
+Train,222,2,vid_0022;vid_0024,3038,15,vid_0000;vid_0001;vid_0002;vid_0003;vid_0004;vid_0008;vid_0009;vid_0010;vid_0011;vid_0013;vid_0016;vid_0017;vid_0018;vid_0019;vid_0020,3260,17,6.81
+Validation,216,1,vid_0021,594,3,vid_0005;vid_0007;vid_0015,810,4,26.67
+Official synthetic geometric stress test,215,1,vid_0023,600,3,vid_0006;vid_0012;vid_0014,815,4,26.38

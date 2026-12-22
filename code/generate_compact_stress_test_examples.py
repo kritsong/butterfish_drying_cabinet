@@ -173,7 +173,7 @@ def main() -> None:
                 spine.set_edgecolor("#3a3a3a")
 
     fig.tight_layout(pad=0.8)
-    fig.savefig(args.output, dpi=300, bbox_inches="tight")
+    fig.savefig(args.output, dpi=600, bbox_inches="tight")
     plt.close(fig)
 
 

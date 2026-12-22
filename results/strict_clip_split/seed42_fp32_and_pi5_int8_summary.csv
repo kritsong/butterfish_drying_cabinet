@@ -1,0 +1,9 @@
+model,regime,fp32_f1,fp32_bal_acc,pi5_int8_acc,pi5_int8_bal_acc,pi5_int8_macro_f1,delta_f1,size_mb,median_ms,p95_ms,fps,selection_status
+resnet18,ImageNet,0.637,0.7567,0.6344,0.7517,0.6301,-0.0069,10.77,12.14,27.98,82.39,Infeasible
+resnet18,Scratch,0.6394,0.7466,0.6429,0.7441,0.6361,-0.0033,10.77,12.15,27.54,82.33,Infeasible
+efficientnet_b0,ImageNet,0.7481,0.8383,0.4307,0.6133,0.4253,-0.3228,4.66,17.21,17.32,58.12,Infeasible
+efficientnet_b0,Scratch,0.842,0.8815,0.8086,0.8551,0.7889,-0.0531,4.66,16.61,32.69,60.19,Infeasible
+mobilenet_v3_small,ImageNet,0.8597,0.9137,0.4307,0.6089,0.4261,-0.4336,1.77,4.74,4.8,210.96,Infeasible
+mobilenet_v3_small,Scratch,0.7934,0.7512,0.8847,0.7814,0.8238,0.0304,1.77,4.92,6.49,203.14,Feasible (Pareto)
+shufflenet_v2_x1_0,ImageNet,0.8742,0.9258,0.8699,0.9117,0.8527,-0.0215,1.61,6.24,6.28,160.32,Feasible (Dom.)
+shufflenet_v2_x1_0,Scratch,0.8736,0.9162,0.8908,0.9139,0.872,-0.0016,1.61,6.11,6.15,163.74,Selected (Pareto)

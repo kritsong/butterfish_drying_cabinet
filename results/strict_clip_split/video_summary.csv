@@ -1,0 +1,7 @@
+split,label,num_videos
+test,finish,1
+test,fish,3
+train,finish,2
+train,fish,15
+val,finish,1
+val,fish,3

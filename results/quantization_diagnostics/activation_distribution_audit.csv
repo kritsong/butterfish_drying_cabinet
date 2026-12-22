@@ -1,0 +1,9 @@
+regime,model,probed_float_tensors,gating_sigmoid_ops,peak_abs_act,p90_layer_max_abs,median_layer_max_abs,max_outlier_ratio,mean_outlier_ratio,mean_asymmetry,pct_tensors_with_neg
+ImageNet,resnet18,38,0,23.64,7.31,4.01,4.1,2.47,0.545,52.6
+ImageNet,efficientnet_b0,228,65,182.78,64.14,7.83,14.22,2.47,0.716,70.6
+ImageNet,mobilenet_v3_small,113,28,59.96,18.91,5.8,7.14,2.1,0.589,77.9
+ImageNet,shufflenet_v2_x1_0,93,0,13.42,6.24,3.45,4.39,2.25,0.453,60.2
+Scratch,resnet18,38,0,15.3,11.27,7.24,2.37,1.88,0.491,52.6
+Scratch,efficientnet_b0,228,65,339.69,141.03,15.79,9.31,2.39,0.68,71.5
+Scratch,mobilenet_v3_small,113,28,28.68,15.44,8.91,14.46,3.44,0.552,77.9
+Scratch,shufflenet_v2_x1_0,93,0,10.14,7.82,5.8,2.35,1.86,0.424,60.2

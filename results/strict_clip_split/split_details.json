@@ -1,0 +1,136 @@
+{
+  "seed": 42,
+  "label_to_videos": {
+    "finish": [
+      {
+        "video_id": "vid_0021",
+        "num_images": 216
+      },
+      {
+        "video_id": "vid_0022",
+        "num_images": 216
+      },
+      {
+        "video_id": "vid_0023",
+        "num_images": 215
+      },
+      {
+        "video_id": "vid_0024",
+        "num_images": 6
+      }
+    ],
+    "fish": [
+      {
+        "video_id": "vid_0001",
+        "num_images": 216
+      },
+      {
+        "video_id": "vid_0003",
+        "num_images": 216
+      },
+      {
+        "video_id": "vid_0017",
+        "num_images": 216
+      },
+      {
+        "video_id": "vid_0018",
+        "num_images": 216
+      },
+      {
+        "video_id": "vid_0008",
+        "num_images": 216
+      },
+      {
+        "video_id": "vid_0016",
+        "num_images": 216
+      },
+      {
+        "video_id": "vid_0019",
+        "num_images": 215
+      },
+      {
+        "video_id": "vid_0002",
+        "num_images": 215
+      },
+      {
+        "video_id": "vid_0005",
+        "num_images": 207
+      },
+      {
+        "video_id": "vid_0020",
+        "num_images": 207
+      },
+      {
+        "video_id": "vid_0009",
+        "num_images": 207
+      },
+      {
+        "video_id": "vid_0010",
+        "num_images": 207
+      },
+      {
+        "video_id": "vid_0012",
+        "num_images": 206
+      },
+      {
+        "video_id": "vid_0004",
+        "num_images": 202
+      },
+      {
+        "video_id": "vid_0013",
+        "num_images": 198
+      },
+      {
+        "video_id": "vid_0006",
+        "num_images": 198
+      },
+      {
+        "video_id": "vid_0007",
+        "num_images": 198
+      },
+      {
+        "video_id": "vid_0014",
+        "num_images": 196
+      },
+      {
+        "video_id": "vid_0015",
+        "num_images": 189
+      },
+      {
+        "video_id": "vid_0011",
+        "num_images": 179
+      },
+      {
+        "video_id": "vid_0000",
+        "num_images": 112
+      }
+    ]
+  },
+  "video_to_split": {
+    "vid_0024": "train",
+    "vid_0022": "train",
+    "vid_0021": "val",
+    "vid_0023": "test",
+    "vid_0018": "train",
+    "vid_0008": "train",
+    "vid_0016": "train",
+    "vid_0003": "train",
+    "vid_0017": "train",
+    "vid_0001": "train",
+    "vid_0002": "train",
+    "vid_0019": "train",
+    "vid_0010": "train",
+    "vid_0020": "train",
+    "vid_0009": "train",
+    "vid_0005": "val",
+    "vid_0012": "test",
+    "vid_0004": "train",
+    "vid_0006": "test",
+    "vid_0007": "val",
+    "vid_0013": "train",
+    "vid_0014": "test",
+    "vid_0015": "val",
+    "vid_0011": "train",
+    "vid_0000": "train"
+  }
+}

@@ -1,0 +1,9 @@
+regime,model,clean_int8_f1,geom_stress_int8_f1,illumination_shift_f1,moisture_glare_blur_f1,partial_occlusion_f1,combined_env_f1
+ImageNet,resnet18,1.0,0.6279,0.9984,1.0,1.0,1.0
+ImageNet,efficientnet_b0,0.5053,0.4321,0.7208,0.5374,0.4927,0.6267
+ImageNet,mobilenet_v3_small,0.4889,0.4302,0.3677,0.3777,0.7055,0.4144
+ImageNet,shufflenet_v2_x1_0,0.9388,0.8539,0.9084,0.8602,0.8691,0.8076
+Scratch,resnet18,0.9763,0.6442,0.7841,0.8961,0.9658,0.825
+Scratch,efficientnet_b0,0.9969,0.778,0.9528,0.9604,0.9889,0.9729
+Scratch,mobilenet_v3_small,0.9952,0.8238,0.8932,0.9856,0.9216,0.8873
+Scratch,shufflenet_v2_x1_0,0.9829,0.8733,0.8748,0.9502,0.9783,0.9346

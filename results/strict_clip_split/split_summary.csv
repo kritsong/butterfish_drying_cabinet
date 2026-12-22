@@ -1,0 +1,7 @@
+split,label,num_images
+test,finish,215
+test,fish,600
+train,finish,222
+train,fish,3038
+val,finish,216
+val,fish,594
